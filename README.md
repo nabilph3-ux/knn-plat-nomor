@@ -2,8 +2,8 @@
 
 Pencatatan kendaraan di gerbang akses area yang masih manual lambat, rawan salah baca, dan tidak mencatat asal wilayah kendaraan. Proyek ini membangun sistem berbasis KNN yang membaca plat nomor dari citra kamera dan mengenali wilayah registrasinya.
 
-**Mata kuliah / materi:** Pembelajaran Mesin untuk Pengenalan (K-Nearest Neighbors)
-**Status:** Prototipe berjalan, perbaikan segmentasi masih berlangsung
+**Mata kuliah / materi:** Pembelajaran Mesin untuk Pengenalan (K-Nearest Neighbors)  
+**Status:** Selesai — Iterasi 4 segmentasi, evaluasi akhir, dan demo interaktif siap digunakan
 
 ## Anggota Kelompok
 
@@ -29,72 +29,68 @@ Gerbang akses area, seperti kampus, perumahan, perkantoran, dan area parkir, dil
 
 ## Alur Sistem
 
-1. Citra kendaraan diambil, area plat dipotong.
-2. Citra plat diproses: grayscale, peningkatan kontras (CLAHE), thresholding.
-3. Plat disegmentasi menjadi karakter terpisah menggunakan kontur OpenCV.
+1. Citra kendaraan diambil, area plat dipotong (pada demo mendukung *auto-zoom* multi-kandidat).
+2. Citra plat diproses: grayscale, peningkatan kontras (CLAHE), thresholding (Otsu & Adaptif).
+3. Plat disegmentasi menjadi karakter terpisah menggunakan kontur OpenCV (`RETR_LIST`), pemisahan karakter menyatu (*vertical projection profile*), dan penyaringan baris dominan.
 4. Fitur HOG diekstraksi dari tiap karakter, lalu diklasifikasikan oleh KNN (huruf A-Z dan angka 0-9).
 5. Hasil disusun menjadi teks plat dengan aturan format plat Indonesia (1-2 huruf, 1-4 angka, 0-3 huruf).
-6. Kode wilayah dipisahkan dan dicocokkan dengan tabel kode wilayah.
+6. Kode wilayah dipisahkan dan dicocokkan dengan tabel kode wilayah (61 kode).
 
-## Hasil Sementara
+## Hasil Evaluasi
+
+### 1. Pelatihan Model KNN + HOG
 
 | Tahap | Hasil |
 |---|---|
 | Akurasi baca karakter, fitur piksel mentah (baseline) | 73,5% |
 | Akurasi baca karakter, piksel + regang kontras | 81,5% |
-| Akurasi baca karakter, HOG + KNN (k=5, bobot jarak), data uji terpisah | 91,9% |
-| Akurasi baca karakter saat segmentasi tepat | 94,4% |
-| Plat dengan jumlah karakter terpotong tepat (3 iterasi segmentasi) | 11,7% → 27,4% → 41,6% |
-| Kode wilayah benar, dari semua plat uji (197 plat) | 57,9% |
-| Kode wilayah benar, dari plat yang berhasil dibaca (150 plat) | 76,0% |
+| Akurasi baca karakter, HOG + KNN (k=5, bobot jarak), data uji terpisah | **91,9%** |
 
-Catatan: baris pertama sampai ketiga diukur pada pembagian acak awal. Angka 91,9% diukur pada folder `test` yang tidak dipakai saat pelatihan.
+*Catatan: baris pertama dan kedua diukur pada pembagian acak awal. Angka 91,9% diukur pada folder `test` yang tidak dipakai saat pelatihan.*
+
+### 2. Perbaikan Segmentasi & Evaluasi Akhir (`n = 193` plat uji)
+
+| Metrik | Iterasi 3 | Iterasi 4 | Perubahan |
+|---| :---: | :---: | :---: |
+| Plat dengan jumlah karakter terpotong tepat | 41,6% | **52,8%** (102/193) | +11,2 poin |
+| Plat persis benar (tanpa aturan format) | — | **35,2%** (68/193) | — |
+| Plat persis benar (dengan aturan format) | 31,0% | **38,9%** (75/193) | +7,9 poin |
+| Akurasi baca karakter saat segmentasi pas (`n = 759` kar.) | — | **93,41%** | — |
+
+*(Progres jumlah karakter tepat dari Iterasi 1 → 4: **11,7% → 27,4% → 41,6% → 52,8%**)*
+
+### 3. Deteksi Kode Wilayah
+
+| Metrik | Hasil |
+|---|---|
+| Kode wilayah berhasil terbaca | **148/193 (76,7%)** |
+| Kode wilayah tepat, dari semua plat uji | **121/193 (62,7%)** |
+| Kode wilayah tepat, dari plat yang berhasil terbaca | **121/148 (81,8%)** |
+
+Pasangan karakter yang paling sering tertukar pada plat uji segmentasi pas adalah `8 → 0` (3×), `M → N` (2×), dan `9 → 8` (2×).
+
+## Grafik & Artefak Evaluasi
+
+Semua grafik hasil evaluasi tersimpan di folder `hasil/`:
+- `hasil/01_progres_segmentasi.png` — Perbandingan segmentasi Iterasi 3 vs Iterasi 4
+- `hasil/02_confusion_matrix.png` — *Confusion matrix* 36 kelas (karakter dari plat uji segmentasi pas)
+- `hasil/03_top10_salah_baca.png` — Top-10 pasangan karakter salah baca
+- `hasil/04_akurasi_wilayah.png` — Top-12 kode wilayah: total plat asli vs tepat terbaca
+- `hasil/evaluasi_iterasi4.csv` — Rekap hasil evaluasi per plat
 
 ## Struktur Folder
 
-```
+```text
 .
 ├── README.md
+├── demo_auto_zoom.py         # skrip demo interaktif (upload foto via Choose Files)
 ├── data/
 │   └── kode_wilayah.csv      # tabel kode plat -> wilayah (61 kode, 22 di Jawa)
+├── hasil/
+│   ├── 01_progres_segmentasi.png
+│   ├── 02_confusion_matrix.png
+│   ├── 03_top10_salah_baca.png
+│   ├── 04_akurasi_wilayah.png
+│   └── evaluasi_iterasi4.csv
 └── notebooks/
-    └── knn_plat_nomor.ipynb  # seluruh alur: dataset, pelatihan, segmentasi, wilayah
-```
-
-Dataset gambar tidak disimpan di repo (ukuran besar dan lisensi milik pembuatnya).
-
-## Teknologi
-
-- Python
-- OpenCV, NumPy, scikit-learn, scikit-image (HOG), pandas, Matplotlib
-- Google Colab dan Google Drive
-
-## Dataset
-
-- Foto plat dan label karakter: [Indonesian License Plate Dataset (Kaggle, juanthomaswijaya)](https://www.kaggle.com/datasets/juanthomaswijaya/indonesian-license-plate-dataset). Berisi dua bagian: foto kendaraan dengan kotak plat dan teks plat, serta potongan plat dengan kotak per karakter (36 kelas). Lisensi tertulis "unknown" di Kaggle.
-- Tabel kode wilayah: disusun dari Wikipedia (Vehicle registration plates of Indonesia), Mojok.co, dan detik Jatim. Perlu diverifikasi dengan sumber resmi Samsat/Korlantas.
-
-## Cara Menjalankan
-
-1. Buat token API di Kaggle (Settings, API), simpan di Colab Secrets dengan nama `KAGGLE_API_TOKEN`.
-2. Buka `notebooks/knn_plat_nomor.ipynb` di Google Colab.
-3. Jalankan sel secara berurutan. Dataset diunduh ke Google Drive.
-
-## Batasan
-
-- Fokus pada plat nomor Indonesia berformat standar.
-- Posisi plat pada foto kendaraan diambil dari label dataset, belum dideteksi otomatis.
-- Segmentasi klasik (kontur) masih gagal pada plat buram, kontras rendah, atau karakter yang menyatu.
-- Huruf dan angka yang mirip (O/0, I/1, B/8, Q/0) sering tertukar.
-- Kode wilayah menunjukkan tempat registrasi kendaraan, bukan lokasi kendaraan saat ini.
-- Beberapa kode mencakup lebih dari satu kota (misalnya `B` untuk Jabodetabek).
-
-## Rencana Pengerjaan
-
-- [x] Menentukan dataset karakter plat
-- [x] Menyusun tabel kode wilayah
-- [x] Preprocessing dan segmentasi karakter (iterasi awal)
-- [x] Melatih dan menguji KNN
-- [x] Modul pencocokan wilayah
-- [ ] Perbaikan segmentasi (karakter menyatu, tulisan masa berlaku)
-- [ ] Evaluasi akhir dan laporan
+    └── knn_plat_nomor.ipynb  # seluruh alur: dataset, pelatihan, segmentasi, wilayah, evaluasi
