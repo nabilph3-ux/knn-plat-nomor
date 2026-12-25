@@ -9,9 +9,9 @@ Pencatatan kendaraan di gerbang akses area yang masih manual lambat, rawan salah
 
 | No | Nama | NIM | Peran |
 |---|---|---|---|
-| 1 | Nabil Putra Hidayah | (isi NIM) | (isi peran, misalnya: dataset dan pelatihan KNN) |
-| 2 | (isi nama anggota) | (isi NIM) | (isi peran) |
-| 3 | (isi nama anggota) | (isi NIM) | (isi peran) |
+| 1 | Nabil Putra Hidayah | 101032400054 | (isi peran, misalnya: dataset dan pelatihan KNN) |
+| 2 | Yudha Bagus Pratama | 101032400196 | (isi peran) |
+| 3 | Azfa Hilmy Abiyan | 101032430012 | (isi peran) |
 
 **Kelompok:** (isi nomor atau nama kelompok)
 
