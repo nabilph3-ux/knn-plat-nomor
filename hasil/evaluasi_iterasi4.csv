@@ -1,0 +1,194 @@
+file,ground_truth,pred_raw,pred_fmt,n_gt,n_pred,seg_pas,exact_raw,exact_fmt,kode_gt,kode_pred,provinsi_pred,wilayah_benar
+test001.jpg,B9140BCD,B9140BCD,B9140BCD,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test001.jpg,B2407UZO,B2407UZD,B2407UZD,8,8,True,False,False,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test001.jpg,B2842PKM,B2842PKN,B2842PKN,8,8,True,False,False,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test002.jpg,BG1352AE,BG1352AE,BG1352AE,8,8,True,True,True,BG,BG,Sumatera Selatan,True
+test003.jpg,B2634UZF,B2634UZF,B2634UZF,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test003.jpg,B1995JVK,B1995JVK,B1995JVK,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test004.jpg,B9062VEH,990621EH,B9062AEH,8,8,True,False,False,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test005.jpg,DD8798KM,DD79BKM,DD79BKM,8,7,False,False,False,DD,DD,Sulawesi Selatan,True
+test006.jpg,T1329KC,T1329KC,T1329KC,7,7,True,True,True,T,T,Jawa Barat,True
+test007.jpg,AD8865EE,AD8865EEL,AD8865EEL,8,9,False,False,False,AD,AD,Jawa Tengah,True
+test008.jpg,DK1157AAB,DK1157AAB,DK1157AAB,9,9,True,True,True,DK,DK,Bali,True
+test008.jpg,AA1997FE,AA199TAFE,AA1997AFE,8,9,False,False,False,AA,AA,Jawa Tengah,True
+test009.jpg,H8518NA,HB518NA,HB518NA,7,7,True,False,False,H,,,False
+test009.jpg,K1649GB,GW9A,GW9A,7,4,False,False,False,K,,,False
+test010.jpg,B9416PCN,B9416PCN,B9416PCN,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test010.jpg,H1147UY,H1147UY,H1147UY,7,7,True,True,True,H,H,Jawa Tengah,True
+test011.jpg,H1691IL,HIN71L,HI071L,7,6,False,False,False,H,,,False
+test011.jpg,B9374RI,ATB1,A1BB,7,4,False,False,False,B,A,Banten,False
+test011.jpg,D1204AIG,L41204AIG,LL1204AIG,8,9,False,False,False,D,,,False
+test012.jpg,E1887BA,E11887B,EA1887B,7,7,True,False,False,E,EA,Nusa Tenggara Barat,False
+test013.jpg,B1439UZP,1BU4P,WB04P,8,5,False,False,False,B,,,False
+test013.jpg,B1128WOS,B1128WOS,B1128WOS,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test014.jpg,B1388DFX,NB1388DFN,NB1388DFN,8,9,False,False,False,B,,,False
+test015.jpg,AD1798BT,AD1798BT,AD1798BT,8,8,True,True,True,AD,AD,Jawa Tengah,True
+test016.jpg,E1517DQ,E1517D0,E1517DQ,7,7,True,False,True,E,E,Jawa Barat,True
+test017.jpg,AD8982FS,AD8982FS,AD8982FS,8,8,True,True,True,AD,AD,Jawa Tengah,True
+test018.jpg,L7603UA,L76031UA,L7603NUA,7,8,False,False,False,L,L,Jawa Timur,True
+test019.jpg,AD7HS,4UL7HS,AU07HS,5,6,False,False,False,AD,,,False
+test019.jpg,B1959WYK,BL1959WYK,BL1959WYK,8,9,False,False,False,B,BL,Aceh,False
+test020.jpg,AG8634EK,AG8634E1,AG8634EN,8,8,True,False,False,AG,AG,Jawa Timur,True
+test020.jpg,AD1329PY,AD1328PY,AD1328PY,8,8,True,False,False,AD,AD,Jawa Tengah,True
+test021.jpg,BA1709DW,BA1709DW,BA1709DW,8,8,True,True,True,BA,BA,Sumatera Barat,True
+test021.jpg,W1236VZ,W1236Z,W1236Z,7,6,False,False,False,W,W,Jawa Timur,True
+test022.jpg,W1825OZ,W1825OZ,W1825OZ,7,7,True,True,True,W,W,Jawa Timur,True
+test022.jpg,L1202UE,LY202UE,LY202UE,7,7,True,False,False,L,,,False
+test022.jpg,L3823IB,NBB00,NB200,7,5,False,False,False,L,,,False
+test023.jpg,B1730JLO,B730JLO,B730JLO,8,7,False,False,False,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test024.jpg,B2964TRU,B2964TRU1,BA9640RUA,8,9,False,False,False,B,BA,Sumatera Barat,False
+test025.jpg,S5585LP,,,7,2,False,False,False,S,,,False
+test025.jpg,L2858RR,,,7,0,False,False,False,L,,,False
+test025.jpg,W1185ZO,W1185ZO,W1185ZO,7,7,True,True,True,W,W,Jawa Timur,True
+test025.jpg,9840VU,NP1,NP1,6,3,False,False,False,,,,False
+test026.jpg,N9652DF,AJB2,AJ02,7,4,False,False,False,N,,,False
+test026.jpg,L3836ZX,,,7,2,False,False,False,L,,,False
+test027.jpg,N1905IG,N1905IG,N1905IG,7,7,True,True,True,N,N,Jawa Timur,True
+test027.jpg,B1109CLR,1109GLR,A109GLR,8,7,False,False,False,B,A,Banten,False
+test027.jpg,L1840AA,L1840A,L1840A,7,6,False,False,False,L,L,Jawa Timur,True
+test028.jpg,L1438EO,0438EO,A438EO,7,6,False,False,False,L,A,Banten,False
+test028.jpg,L1436AAA,L1436AAA,L1436AAA,8,8,True,True,True,L,L,Jawa Timur,True
+test029.jpg,W1518WF,N1516M,N1516M,7,6,False,False,False,W,N,Jawa Timur,False
+test029.jpg,G1986N,G1906N,G1906N,6,6,True,False,False,G,G,Jawa Tengah,True
+test029.jpg,L1588OO,L1588FW9,L1588FWU,7,8,False,False,False,L,L,Jawa Timur,True
+test029.jpg,L1436AAA,LL1436AAA,LL1436AAA,8,9,False,False,False,L,,,False
+test030.jpg,S8062NF,S8062NF,S8062NF,7,7,True,True,True,S,S,Jawa Timur,True
+test030.jpg,G1894TE,G1894TE,G1894TE,7,7,True,True,True,G,G,Jawa Tengah,True
+test031.jpg,L1560JQ,L1560J0,L1560JO,7,7,True,False,False,L,L,Jawa Timur,True
+test031.jpg,L1568Q0,L15680O,L1568QO,7,7,True,False,False,,L,Jawa Timur,False
+test031.jpg,L1932AAZ,LB32AAZ,LB32AAZ,8,7,False,False,False,L,,,False
+test032.jpg,B2754SKY,B2754SKY,B2754SKY,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test032.jpg,W1192K,W1192,W1192,6,5,False,False,False,W,W,Jawa Timur,True
+test033.jpg,L4561VK,L534U1,LF3401,7,6,False,False,False,L,,,False
+test033.jpg,L2693GA,,,7,2,False,False,False,L,,,False
+test033.jpg,W9847G,WWK8841U,WW0884UU,6,8,False,False,False,W,,,False
+test033.jpg,L1762ABJ,1U942AA,UU942AA,8,7,False,False,False,L,,,False
+test035.jpg,L9643NN,L96NN1,L96NNI,7,6,False,False,False,L,L,Jawa Timur,True
+test035.jpg,L5247GI,5247G0,A247GU,7,6,False,False,False,L,A,Banten,False
+test035.jpg,L2498AAM,,,8,2,False,False,False,L,,,False
+test035.jpg,W1696YO,1W1696Y0,NW1696YO,7,8,False,False,False,W,,,False
+test036.jpg,B1231JJA,1W1W,PW1W,8,4,False,False,False,B,,,False
+test036.jpg,B1618UAE,B168UI,B168UI,8,6,False,False,False,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test037.jpg,L1775V0,L1775JHO,L1775JHO,7,8,False,False,False,,L,Jawa Timur,False
+test037.jpg,L300RX,L300RX,L300RX,6,6,True,True,True,L,L,Jawa Timur,True
+test037.jpg,L1879VG,JLJ879ADG,JL1879ADG,7,9,False,False,False,L,,,False
+test038.jpg,D1523YCN,D1523YCN,D1523YCN,8,8,True,True,True,D,D,Jawa Barat,True
+test038.jpg,L1877ACU,L1877ACU,L1877ACU,8,8,True,True,True,L,L,Jawa Timur,True
+test039.jpg,L1069VK,L10KK9BK,L1091ABK,7,8,False,False,False,L,L,Jawa Timur,True
+test040.jpg,S1595LL,S159LL,S159LL,7,6,False,False,False,S,S,Jawa Timur,True
+test041.jpg,B1231JJA,B1231JJA,B1231JJA,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test042.jpg,AD1174SF,AD1174SF,AD1174SF,8,8,True,True,True,AD,AD,Jawa Tengah,True
+test043.jpg,W1898YW,W1898MW,W1898MW,7,7,True,False,False,W,W,Jawa Timur,True
+test043.jpg,W1470PG,W1470PG,W1470PG,7,7,True,True,True,W,W,Jawa Timur,True
+test044.jpg,L1930KF,L1930KF,L1930KF,7,7,True,True,True,L,L,Jawa Timur,True
+test044.jpg,N1004HE,N1004HE,N1004HE,7,7,True,True,True,N,N,Jawa Timur,True
+test045.jpg,S1347LJ,S1347LJ,S1347LJ,7,7,True,True,True,S,S,Jawa Timur,True
+test046.jpg,L1470ABK,,,8,2,False,False,False,L,,,False
+test046.jpg,L1265MX,L12,L12,7,3,False,False,False,L,L,Jawa Timur,True
+test047.jpg,N1524SY,N1524SY,N1524SY,7,7,True,True,True,N,N,Jawa Timur,True
+test047.jpg,L1678ACE,L1678ACE,L1678ACE,8,8,True,True,True,L,L,Jawa Timur,True
+test048.jpg,L9316BC,L9316BG,L9316BG,7,7,True,False,False,L,L,Jawa Timur,True
+test048.jpg,W1838AY,1180,A180,7,4,False,False,False,W,A,Banten,False
+test049.jpg,N1376DE,L2LX6R29E,LE0760BAE,7,9,False,False,False,N,,,False
+test049.jpg,N79AP,LJ939,LJ939,5,5,True,False,False,N,,,False
+test050.jpg,L1265OF,BL12650F,BL1265AF,7,8,False,False,False,L,BL,Aceh,False
+test050.jpg,N1095G,N10951,N1095T,6,6,True,False,False,N,N,Jawa Timur,True
+test051.jpg,N1718HC,NV171811C,NV1718IHC,7,9,False,False,False,N,,,False
+test052.jpg,N6497KS,,,7,1,False,False,False,N,,,False
+test052.jpg,N5235ABX,286,B86,8,3,False,False,False,N,B,DKI Jakarta / Banten / Jawa Barat,False
+test052.jpg,N4980KJ,,,7,2,False,False,False,N,,,False
+test053.jpg,N1365AAO,X5AAO,X5AAO,8,5,False,False,False,N,,,False
+test054.jpg,N1077AAK,N1077AAK,N1077AAK,8,8,True,True,True,N,N,Jawa Timur,True
+test054.jpg,N1084AAO,N1084AA0,N1084AAO,8,8,True,False,True,N,N,Jawa Timur,True
+test055.jpg,N1610KS,N1610KS,N1610KS,7,7,True,True,True,N,N,Jawa Timur,True
+test056.jpg,N924CIA,9924GIA1,E9240IAW,7,8,False,False,False,N,E,Jawa Barat,False
+test056.jpg,N1623HB,N623HB,N623HB,7,6,False,False,False,N,N,Jawa Timur,True
+test056.jpg,L1430HF,L1430HF,L1430HF,7,7,True,True,True,L,L,Jawa Timur,True
+test057.jpg,N1342T,N1342T,N1342T,6,6,True,True,True,N,N,Jawa Timur,True
+test057.jpg,N4145AB,RD45A9,RD45AA,7,6,False,False,False,N,,,False
+test057.jpg,N1396AAH,N1396AAH,N1396AAH,8,8,True,True,True,N,N,Jawa Timur,True
+test058.jpg,N3153ACB,N375310B,N3753ACB,8,8,True,False,False,N,N,Jawa Timur,True
+test058.jpg,N5829KJ,,,7,0,False,False,False,N,,,False
+test058.jpg,N1780JL,N1780JL,N1780JL,7,7,True,True,True,N,N,Jawa Timur,True
+test059.jpg,W8774PA,187749TW,A8774FTW,7,8,False,False,False,W,A,Banten,False
+test059.jpg,B9162FXU,B9162FXU,B9162FXU,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test060.jpg,L1846JE,0LFTB6JE,DL4106JE,7,8,False,False,False,L,DL,Sulawesi Utara,False
+test060.jpg,M1457ITA,M14570A,M1457TA,8,7,False,False,False,M,M,Jawa Timur,True
+test061.jpg,AA1971KJ,AA1971KJ,AA1971KJ,8,8,True,True,True,AA,AA,Jawa Tengah,True
+test061.jpg,BD1146DH,BD11A6DH,BD1146DH,8,8,True,False,True,BD,BD,Bengkulu,True
+test062.jpg,B9654PEU,B969PEU,B969PEU,8,7,False,False,False,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test062.jpg,AE7244S,NE72447S,NE7244KS,7,8,False,False,False,AE,,,False
+test063.jpg,S1208BI,S1208BI,S1208BI,7,7,True,True,True,S,S,Jawa Timur,True
+test064.jpg,AE8137G,GAE8137G1,GA0813AGM,7,9,False,False,False,AE,,,False
+test065.jpg,H1706SW,H1706SW,H1706SW,7,7,True,True,True,H,H,Jawa Tengah,True
+test066.jpg,T1220HS,T1220H,T1220H,7,6,False,False,False,T,T,Jawa Barat,True
+test066.jpg,H1790ZY,H1790ZY,H1790ZY,7,7,True,True,True,H,H,Jawa Tengah,True
+test067.jpg,L1855BR,L1855BR,L1855BR,7,7,True,True,True,L,L,Jawa Timur,True
+test067.jpg,AB1274EV,AB1274EV,AB1274EV,8,8,True,True,True,AB,AB,DI Yogyakarta,True
+test068.jpg,B2310UZS,B2310UZS,B2310UZS,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test068.jpg,G1264CM,G126CNN,G126CNN,7,7,True,False,False,G,G,Jawa Tengah,True
+test069.jpg,AA1138AK,AA1138AK,AA1138AK,8,8,True,True,True,AA,AA,Jawa Tengah,True
+test070.jpg,B2160TOB,B2160T0B,B2160TOB,8,8,True,False,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test070.jpg,B2597BYK,B25979BYK,BA5979BYK,8,9,False,False,False,B,BA,Sumatera Barat,False
+test071.jpg,G9545AG,G9545AG,G9545AG,7,7,True,True,True,G,G,Jawa Tengah,True
+test072.jpg,BG1870IB,BG1870IB,BG1870IB,8,8,True,True,True,BG,BG,Sumatera Selatan,True
+test073.jpg,T1187HB,EJ6L9,EJ6LU,7,5,False,False,False,T,,,False
+test073.jpg,A1330FP,A1330FP,A1330FP,7,7,True,True,True,A,A,Banten,True
+test074.jpg,G1368GE,G1368GE,G1368GE,7,7,True,True,True,G,G,Jawa Tengah,True
+test074.jpg,B1081CMR,BM10810MR,BM1081CMR,8,9,False,False,False,B,BM,Riau,False
+test075.jpg,G2474XZ,G1U4041L,GD2404IL,7,8,False,False,False,G,,,False
+test075.jpg,G9173BP,G9173BP,G9173BP,7,7,True,True,True,G,G,Jawa Tengah,True
+test075.jpg,7066OF,999,E99,6,3,False,False,False,,E,Jawa Barat,False
+test076.jpg,G2151ASF,,,8,0,False,False,False,G,,,False
+test076.jpg,E500MA,E500W,E500W,6,5,False,False,False,E,E,Jawa Barat,True
+test076.jpg,G4689SN,G4608SN,G4608SN,7,7,True,False,False,G,G,Jawa Tengah,True
+test077.jpg,G1754QZ,G9175,G9175,7,5,False,False,False,G,G,Jawa Tengah,True
+test078.jpg,H1413DH,HD413BDH,HD413BDH,7,8,False,False,False,H,,,False
+test079.jpg,T1688GY,T1688GY,T1688GY,7,7,True,True,True,T,T,Jawa Barat,True
+test079.jpg,A1260AJ,A1260AU,A1260AU,7,7,True,False,False,A,A,Banten,True
+test080.jpg,D77HSB,D77E1BB,D7751BB,6,7,False,False,False,D,D,Jawa Barat,True
+test080.jpg,B1861TOI,B10B11OU,B1001AOU,8,8,True,False,False,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test080.jpg,D1160ADE,D1160ADE,D1160ADE,8,8,True,True,True,D,D,Jawa Barat,True
+test081.jpg,F8097BD,F368097BD,FA6809ABD,7,9,False,False,False,F,,,False
+test081.jpg,F1992AM,1997ZAM,A997ZAM,7,7,True,False,False,F,A,Banten,False
+test082.jpg,E1824YZ,E1241ZA,E1241ZA,7,7,True,False,False,E,E,Jawa Barat,True
+test082.jpg,B9093UEX,B90930EX,B9093UEX,8,8,True,False,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test083.jpg,F5052AAE,0521,O521,8,4,False,False,False,F,,,False
+test083.jpg,F5452CQ,5452GU,A452GU,7,6,False,False,False,F,A,Banten,False
+test084.jpg,B1158PYP,B1158PYP,B1158PYP,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test084.jpg,B1242VOY,B1242V0Y,B1242VOY,8,8,True,False,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test085.jpg,B1315KIF,B1315KIF,B1315KIF,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test085.jpg,B2938FVJ,B2938FVJW,BA9380VJW,8,9,False,False,False,B,BA,Sumatera Barat,False
+test085.jpg,B2560SKZ,B2560SKZ,B2560SKZ,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test086.jpg,B1291NOJ,B1291N0J,B1291NBJ,8,8,True,False,False,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test086.jpg,B1556NRC,9L9KAB9,HL99ABA,8,7,False,False,False,B,,,False
+test087.jpg,B6823WXR,UB6823UXR,UB6823UXR,8,9,False,False,False,B,,,False
+test087.jpg,B6317NXK,B6317XK,B6317XK,8,7,False,False,False,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test087.jpg,F2215FCQ,,,8,2,False,False,False,F,,,False
+test087.jpg,4039NHR,4039NHR,A039NHR,7,7,True,True,False,,A,Banten,False
+test088.jpg,B2190TYB,B2190TYB,B2190TYB,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test088.jpg,B1902VKA,B1902VKAM,BA9020KAM,8,9,False,False,False,B,BA,Sumatera Barat,False
+test089.jpg,D8609N,WD8609N,WD8609N,6,7,False,False,False,D,,,False
+test089.jpg,A8406ZE,A8406ZE,A8406ZE,7,7,True,True,True,A,A,Banten,True
+test089.jpg,B1246KRK,B1246KNK,B1246KNK,8,8,True,False,False,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test090.jpg,T9314E,T9314E,T9314E,6,6,True,True,True,T,T,Jawa Barat,True
+test090.jpg,N9579U,N57931,N5793U,6,6,True,False,False,N,N,Jawa Timur,True
+test091.jpg,B2910KZW,B2910KZW,B2910KZW,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test091.jpg,B9721KXV,B9721KXV,B9721KXV,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test092.jpg,B1104AAA,B1104AAAW,BA1040AAW,8,9,False,False,False,B,BA,Sumatera Barat,False
+test092.jpg,T1579FN,T1579FN,T1579FN,7,7,True,True,True,T,T,Jawa Barat,True
+test092.jpg,B2346POC,B2346POC,B2346POC,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test093.jpg,B2026BIU,B20260,B2026A,8,6,False,False,False,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test094.jpg,G1255EJ,G1255EJ,G1255EJ,7,7,True,True,True,G,G,Jawa Tengah,True
+test095.jpg,B1201KAD,B1201KAD,B1201KAD,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test095.jpg,B2310JUK,B2310JUK,B2310JUK,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test095.jpg,B28YHH,B28YHH,B28YHH,6,6,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test096.jpg,B1354COJ,B13541OJ,B1354COJ,8,8,True,False,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test096.jpg,B1502NRO,B102NRO,B102NRO,8,7,False,False,False,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test097.jpg,B1650NOG,1650,W650,8,4,False,False,False,B,W,Jawa Timur,False
+test097.jpg,B6354SVL,654SVL,B54SVL,8,6,False,False,False,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test098.jpg,B1779DOB,B1779D0B,B1779DOB,8,8,True,False,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test099.jpg,B2017PBQ,B2017RB0,B2017RBQ,8,8,True,False,False,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test099.jpg,B1892WZT,1B1892WZT,AB1892WZT,8,9,False,False,False,B,AB,DI Yogyakarta,False
+test100.jpg,B1071PRG,B071PRG,B071PRG,8,7,False,False,False,B,B,DKI Jakarta / Banten / Jawa Barat,True
+test100.jpg,B2134PZJ,B2134PZJ,B2134PZJ,8,8,True,True,True,B,B,DKI Jakarta / Banten / Jawa Barat,True
