@@ -1,4 +1,4 @@
-```
+
 
 > **Catatan file pendukung di luar repositori (Google Drive):** `knn_hog.joblib` (~38 MB), `karakter.npz` (~10 MB), dan folder `data_mentah/` disimpan di `/content/drive/MyDrive/knn-plat/` agar repositori tetap ringan.
 
