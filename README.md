@@ -158,6 +158,6 @@ Mata Kuliah: **Pembelajaran Mesin untuk Pengenalan**
 
 ## Sumber Dataset & Lisensi
 
-- **Dataset 1 (plat utuh & kode wilayah):** `<isi tautan Kaggle Dataset 1>`
-- **Dataset 2 (karakter plat nomor Indonesia):** `<isi tautan Kaggle Dataset 2>`
-- **Lisensi:** `<mis. MIT License / untuk keperluan akademik>`
+- **Dataset 1 (plat utuh & kode wilayah):(https://www.kaggle.com/datasets/juanthomaswijaya/indonesian-license-plate-dataset)
+- **Dataset 2 (karakter plat nomor Indonesia):(https://www.kaggle.com/datasets/juanthomaswijaya/indonesian-license-plate-dataset)`
+
